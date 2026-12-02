@@ -1,5 +1,7 @@
 # Usman Dawood Afridi — Portfolio
 
+**[Visit my live portfolio →](https://usmanafrydy.github.io/usman-dawood-afridi-portfolio/)**
+
 Personal portfolio focused on Software Engineering, cybersecurity, and web development.
 
 ## Features
@@ -20,4 +22,4 @@ This is a static HTML, CSS, and JavaScript website with no build step. Serve thi
 - `app.js`: interactions
 - `assets/`: project image and certificate
 
-For GitHub Pages, publish the `main` branch from the repository root.
+Hosted on GitHub Pages from the `main` branch and repository root.
